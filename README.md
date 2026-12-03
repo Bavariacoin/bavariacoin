@@ -5,33 +5,32 @@
 
 # Bavarian Studio
 
-An AI studio in Munich. One person, 11 named agents — and the products built
-and operated with them.
+An AI studio in Munich. AI agents do the work, the human decides, and the
+products are built and operated that way.
 
 **[studio.bavarian.app](https://studio.bavarian.app)** ·
-**[AI consulting](https://studio.bavarian.app/en/ki-beratung/)** — executive
-briefings for management and division heads, from someone who works this way
-himself.
+**[AI consulting](https://studio.bavarian.app/en/ki-beratung/)**: executive
+briefings for management and division heads, from a studio that works this
+way every day.
 
 ## How the work runs
 
-11 agents, one point of contact. **Max** (management) takes work in by
-messenger, distributes it to the specialists, coordinates the execution and
-reports the result back:
-
-| | | |
-|---|---|---|
-| **Ludwig** — coding | **Josef** — DevOps | **Klara** — support |
-| **Bruno** — legal & compliance | **Karl** — finance | **Hans** — sales |
-| **Lena** — marketing | **Felix** — growth | **Anna** — content |
-| **Gisela** — training data | | |
+Work comes in by messenger. A coordinating agent hands it to agents with fixed
+roles (coding, operations, support, legal and compliance, finance, sales,
+marketing, content) and reports the result back. The human decides and signs
+off.
 
 ## What runs on it
 
-**[LearnBavarian](https://learn.bavarian.app)** — learning Bavarian, with
+**[Northmeadow](https://northmeadow.ai)**: Northmeadow is the agent brain and
+the knowledge base of the company: provider-independent, with human access,
+securely protected.
+
+**[LearnBavarian](https://learn.bavarian.app)**: learning Bavarian, with
 dialect characters. 10 language versions, more than 2,900 automated tests,
-operated in the EU. It carries its own reviewing agent for dialect quality,
-and the dialogue characters inside the app itself.
+operated in the EU.
+
+More projects: [studio.bavarian.app](https://studio.bavarian.app)
 
 ## Why "bavariacoin"?
 
